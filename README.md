@@ -9,7 +9,7 @@ Add this to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-skyak_axum_core = "0.3.0"
+skyak_axum_core = "0.4.0"
 ```
 
 ## Usage
@@ -133,4 +133,4 @@ This project is licensed under the MIT license.
 
 ## Changelog
 
-See [CHANGELOG.md](CHANGELOG.md).
+See [CHANGELOG.md](https://github.com/skyaktech/axum_core/blob/main/CHANGELOG.md).

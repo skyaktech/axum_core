@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased (0.4.0)
+## 0.4.0
 
 ### Breaking
 
@@ -11,6 +11,9 @@
 - Module `https` renamed to `response`
 - axum's default features are no longer enabled by this crate and `tokio` is no
   longer a dependency; enable what you use in your own `Cargo.toml`
+- A response body that fails to serialize returns the generic JSON 500; the
+  serde error text is no longer sent to the client
+- Minimum supported Rust version is 1.80 (`rust-version` is now set)
 
 ### Added
 
@@ -22,7 +25,6 @@
 - `tracing` feature (default): logs the hidden cause when the response is built
 - `ApiSuccess<T>` with `created` (201) and `no_content` (204) helpers
 - Main items re-exported at the crate root
-- Minimum supported Rust version: 1.80
 
 ### Migration
 
