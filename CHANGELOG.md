@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.1
+
+- Updated locked dependencies; `Cargo.lock` no longer pins the yanked
+  `pin-project-lite` 0.2.16
+
 ## 0.4.0
 
 ### Breaking

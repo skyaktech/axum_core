@@ -9,7 +9,7 @@ Add this to your `Cargo.toml`:
 
 ```toml
 [dependencies]
-skyak_axum_core = "0.4.0"
+skyak_axum_core = "0.4.1"
 ```
 
 ## Usage
